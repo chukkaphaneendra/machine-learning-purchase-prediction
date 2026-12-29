@@ -1,6 +1,0 @@
-Rows after cleaning: 12205
-Accuracy: 0.877
-Precision: 0.576
-Recall: 0.809
-F1: 0.673
-Accuracy if always predicting 'no purchase': 0.844
